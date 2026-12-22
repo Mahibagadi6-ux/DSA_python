@@ -1,5 +1,10 @@
-# write sum of two number 
-a = 5
-b = 10
-c = a + b
-print(c)
+a = 5831
+sum = 0
+while a > 0:
+    r = a%10
+    sum += r
+    a //= 10
+print(sum)    
+      
+   
+    
